@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <style>
+    .ink { stroke: #24292f }
+    .accent { stroke: #3584e4 }
+    @media (prefers-color-scheme: dark) {
+      .ink { stroke: #e6edf3 }
+      .accent { stroke: #62a0ea }
+    }
+  </style>
+  <g stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path class="ink" d="M36 14H92" opacity="0.3"/>
+    <path class="ink" d="M26 38H102" opacity="0.6"/>
+    <path class="accent" d="M40 62H88"/>
+    <path class="ink" d="M14 62V94a24 24 0 0 0 24 24H90a24 24 0 0 0 24-24V62"/>
+  </g>
+</svg>
