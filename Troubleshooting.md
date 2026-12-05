@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ### I installed Stash but nothing happens
 
 On Wayland, GNOME Shell loads newly installed extensions only at login. Log out and back in, then make sure it is enabled:

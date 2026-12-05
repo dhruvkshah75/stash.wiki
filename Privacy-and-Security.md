@@ -1,5 +1,3 @@
-# Privacy and Security
-
 A clipboard manager sees everything you copy, so Stash is built to keep as little as possible, for as short a time as possible.
 
 ## What is kept, and where

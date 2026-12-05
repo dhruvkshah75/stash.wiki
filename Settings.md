@@ -1,5 +1,3 @@
-# Settings
-
 Open the settings window from **Extension Manager** (the gear next to Stash), from the **Extensions** app, or with:
 
 ```bash

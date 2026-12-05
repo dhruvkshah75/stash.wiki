@@ -1,5 +1,3 @@
-# How It Works
-
 ## Design goals
 
 1. **Cost nothing while idle.** No timers, no polling, no background process.

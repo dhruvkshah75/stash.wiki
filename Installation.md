@@ -1,5 +1,3 @@
-# Installation
-
 Stash needs **GNOME Shell 46** (the version in Ubuntu 24.04 LTS). Check yours with:
 
 ```bash
